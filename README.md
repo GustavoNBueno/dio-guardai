@@ -45,7 +45,7 @@ O **GuardAI** atua como um assistente automatizado de **AppSec (Application Secu
 ## ⚙️ Instalação e Configuração
 1. Clone o repositório
 ```
-git clone [https://github.com/GustavoNBueno/guardai-security-agent.git](https://github.com/SEU-USUARIO/guardai-security-agent.git)
+git clone [https://github.com/GustavoNBueno/guardai-security-agent.git](https://github.com/GustavoNBueno/guardai-security-agent.git)
 cd guardai-security-agent
 ```
 2. Crie e ative um ambiente virtual
